@@ -1,0 +1,96 @@
+.rightBar {
+    flex: 3;
+    position: sticky;
+    top: 70px;
+    height: calc(100vh - 70px);
+    overflow-y: scroll;
+    scrollbar-width: none;
+    // background-color: lightgrey;
+    background-color: var(--navbar-bgSoft);
+    color: var(--text-primary);
+
+    .container {
+        padding: 20px;
+
+        .item {
+            padding: 20px;
+            // background-color: white;
+            margin: 15px;
+            background-color: var(--navbar-bg);
+
+            span {
+                color: rgb(202, 202, 202);
+                // color: black;
+                color: var(--text-primary);
+                font-size: 20px;
+            }
+
+            .user {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                margin: 20px;
+                position: relative;
+
+                .userInfo {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    img {
+                        width: 50px;
+                        height: 50px;
+                        border-radius: 50%;
+                        object-fit: cover;
+                    }
+
+                    span {
+                        font-size: 20px;
+                        // color: black;
+                        color: var(--text-primary);
+                    }
+
+                    .online {
+                        width: 12px;
+                        height: 12px;
+                        border-radius: 50%;
+                        background-color: greenyellow;
+                        position: absolute;
+                        top: 0;
+                        left: 35px;
+                    }
+                }
+
+                .buttons {
+                    gap: 10px;
+                    display: flex;
+                    align-items: center;
+
+                    button {
+                        border: none;
+                        padding: 10px;
+                        color: white;
+                        cursor: pointer;
+                        font-size: 20px;
+                        border-radius: 10%;
+                        overflow: hidden;
+
+                        &:first-child {
+                            background-color: #363166;
+                        }
+
+                        &:last-child {
+                            background-color: red;
+                        }
+                    }
+                }
+
+                span {
+                    font-size: 15px;
+                }
+            }
+        }
+
+
+    }
+}
